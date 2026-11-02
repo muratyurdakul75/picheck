@@ -1,1 +1,1 @@
-@@@{"version":"22.0.0","message":"What's new\n\nThe new version of the PiCheck application has been released."}@@@
+@@@{"version":"22.1.0","message":"What's new\n\nFollowing the Pi Node 0.6.4 update, the PiCheck application was experiencing unresponsiveness issues. The application has now been made compatible with Pi Node 0.6.4. To ensure smooth operation, you need to update the PiCheck application to the latest version."}@@@
